@@ -1,0 +1,84 @@
+/* Container principal */
+.app-container {
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 20px;
+  font-family: system-ui, sans-serif;
+}
+
+/* Título */
+h1 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+/* Formulário */
+form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #444;
+  background: #1e1e1e;
+  color: white;
+  font-size: 16px;
+}
+
+select {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #444;
+  background: #1e1e1e;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  background: #646cff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #535bf2;
+}
+
+/* Lista de tarefas */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  margin-bottom: 8px;
+  background: #1e1e1e;
+  border-radius: 8px;
+  border: 1px solid #333;
+}
+
+li span {
+  flex: 1;
+}
+
+li button {
+  background: #e53935;
+}
+
+li button:hover {
+  background: #c62828;
+}
