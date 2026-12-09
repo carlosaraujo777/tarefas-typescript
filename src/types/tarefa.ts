@@ -1,5 +1,6 @@
 // Prioridade só pode ser um desses três valores
 export type Prioridade = "baixa" | "media" | "alta";
+export type Filtro = "todas" | "pendentes" | "concluidas";
 
 // O formato de uma tarefa
 export interface Tarefa {
