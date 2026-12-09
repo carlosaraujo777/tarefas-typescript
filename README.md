@@ -15,7 +15,7 @@ Aplicação de lista de tarefas construída com React e TypeScript, focada em ti
 - CSS
 
 ## 🔗 Link do Projeto
-[Clique aqui para ver rodando](se você subiu na Vercel, coloca o link aqui. Se não, apaga essa parte).
+https://carlosaraujo777.github.io/tarefas-typescript/
 
 ## ⚙️ Como rodar localmente
 npm install
