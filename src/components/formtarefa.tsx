@@ -8,15 +8,25 @@ interface Props {
 export function FormTarefa({ onAdicionar }: Props) {
   const [titulo, setTitulo] = useState<string>("");
   const [prioridade, setPrioridade] = useState<Prioridade>("media");
+ // Adicione junto aos outros estados:
+const [dataLimite, setDataLimite] = useState<string>("");
 
-  function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    if (!titulo.trim()) return;
+// Atualize a função handleSubmit:
+function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+  e.preventDefault();
+  if (!titulo.trim()) return;
 
-    onAdicionar({ titulo: titulo.trim(), prioridade });
-    setTitulo("");
-    setPrioridade("media");
-  }
+  // Agora a gente passa a dataLimite na tarefa nova
+  onAdicionar({ 
+    titulo: titulo.trim(), 
+    prioridade,
+    dataLimite: dataLimite || undefined // Se tiver vazio, manda undefined
+  });
+  
+  setTitulo("");
+  setPrioridade("media");
+  setDataLimite(""); // Limpa a data
+}
 
   return (
     <form onSubmit={handleSubmit}>
@@ -26,6 +36,12 @@ export function FormTarefa({ onAdicionar }: Props) {
         onChange={(e) => setTitulo(e.target.value)}
         placeholder="Nova tarefa..."
       />
+    <input
+  type="date"
+  value={dataLimite}
+  onChange={(e) => setDataLimite(e.target.value)}
+  style={{ padding: "8px", borderRadius: "6px", border: "1px solid #444", background: "#1e1e1e", color: "white" }}
+/>
       <select
         value={prioridade}
         onChange={(e) => setPrioridade(e.target.value as Prioridade)}

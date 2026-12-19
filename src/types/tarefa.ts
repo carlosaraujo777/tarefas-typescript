@@ -8,6 +8,7 @@ export interface Tarefa {
   titulo: string;
   concluida: boolean;
   prioridade: Prioridade;
+   dataLimite?: string;
 }
 
 // O que o formulário manda pra criar tarefa (sem id e concluida)
